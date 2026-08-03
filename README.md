@@ -97,6 +97,12 @@
 
 ---
 
+```
+Feel free to check out my other projects where some i started and then learnt a lot from it but didnt quite optimise it,
+so there will be few projects which is not production ready type, these are my personal projects i used them to learn the language,
+the process and i primarily work in kaggle notebook for their gpu access, so not all projects are here - -__-
+```
+
 ## Hackathons
 
 ### Cardano Hackathon Asia – IBW Edition 2025
