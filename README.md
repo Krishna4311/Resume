@@ -142,8 +142,13 @@
 
 ## Certifications
 
-* **Google Cloud Skill Boost** — Multimodal Retrieval Augmented Generation (RAG)
-* **Google Cloud Skill Boost** — MLOps for Generative AI
+* **Google Cloud Skills Boost** — [Classify Images with TensorFlow on Google Cloud (Deprecated)](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/21546564)
+* **Google Cloud Skills Boost** — [Explore Generative AI in Agent Platform](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17859502)
+* **Google Cloud Skills Boost** — [Future Ready Skills](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17641254)
+* **Google Cloud Skills Boost** — [Machine Learning Operations (MLOps) for Generative AI](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17181207)
+* **Google Cloud Skills Boost** — [Inspect Rich Documents with Gemini Multimodality and Multimodal RAG](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17152367)
+* **Google Cloud Skills Boost** — [Build Real World AI Applications with Gemini and Imagen](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17132798)
+* **Google Cloud Skills Boost** — [Prompt Design in Agent Platform](https://www.skills.google/public_profiles/4ccfb944-7985-4413-999c-c868185fba86/badges/17124817)
 * **NPTEL (IIT Madras)** — Deep Learning for Natural Language Processing (Elite)
 * **Simplilearn** — Machine Learning using Python: Supervised & Unsupervised Learning
 
