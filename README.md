@@ -1,3 +1,6 @@
+```
+NOTE: THE README CONSIST OF IN DETAIL PROJECTS , RESUME IS IN "TarunPandianM_BTech_CSE_AIML.pdf"
+```
 # Tarun Pandian M
 ### Computer Vision Engineer • Research & Development
 
